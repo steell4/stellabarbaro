@@ -8,7 +8,7 @@
   src: url("../fonts/Amiamie-Light.woff") format("woff")
 }
 
-/* Réinitialisation des styles */
+/* réinitialisation styles */
 * {
     margin: 0;
     padding: 0;
@@ -16,6 +16,7 @@
 a{
   color: black;
   text-decoration: none;}
+
 /*mise en page*/
 html { overflow-y: hidden; }
 
@@ -63,7 +64,7 @@ font-size: 18px;
     border-left: solid;
     border-left-width: 0.08em;}
 
-/* Navigation en haut */
+/* navigation en haut */
 .head2 {
     position: absolute;
     top: 0;
@@ -89,7 +90,7 @@ font-size: 18px;
     text-decoration: underline;
 }
 
-/* Bandeau de kaomojis en bas */
+/* bandeau kaomojis*/
 .foot2 {
     position: absolute;
     left: 30px;
@@ -98,7 +99,7 @@ font-size: 18px;
     overflow: hidden;
     white-space: nowrap;
 }
-/* kaomojis en boucle continue */
+
 .defile {
   display: flex;
   width: max-content;
@@ -117,7 +118,7 @@ font-size: 18px;
   to   { transform: translateX(-80%); }   /* -50% = exactement une copie */
 }
 
-/* Texte de description */
+/* texte description */
 .description {
     position: absolute;
     top:70px;
@@ -132,7 +133,7 @@ font-size: 18px;
     line-height: 1.4;
 }
 
-/* IMPORTANT : masque les sections fermées */
+/* masque sections fermées */
 .description[hidden] {
     display: none !important;
 }
@@ -170,7 +171,7 @@ font-size: 18px;
     content: "> ";
 }
 
-/* Galerie silly */
+/* galerie silly */
 .galerie-silly {
     position: absolute;
     top: 70px;
@@ -205,6 +206,19 @@ font-size: 18px;
     border: 1px solid black;
     box-sizing: border-box;
     flex: 0 0 120px;
+}
+
+.galerie-silly {
+    overflow: visible;
+}
+
+.galerie-silly img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.galerie-silly img:hover {
+  transform: rotate(5deg);
 }
 
 /*galerie music*/
@@ -305,7 +319,7 @@ font-size: 18px;
     margin-bottom: 60px;
 }
 
-/* Galerie horizontale des projets */
+/* galerie img projets */
 
 .project-images {
     display: flex;
@@ -315,8 +329,6 @@ font-size: 18px;
     overflow-x: auto;
     overflow-y: hidden;
   }
-
-/* Images à hauteur identique, largeur variable */
 
 .project-images img {
     display: block;
@@ -336,7 +348,7 @@ font-size: 18px;
     z-index: 9999;
 }
 
-/* Image agrandie au centre de l'écran */
+/* img agrandie centre écran */
 .image-preview {
     position: fixed;
     top: 40%;
@@ -351,7 +363,7 @@ font-size: 18px;
     z-index: 99999;
 }
 
-/* Vignette vidéo */
+/* vidéo */
 .video-thumb {
     position: relative;
     height: 170px;
@@ -378,7 +390,7 @@ font-size: 18px;
     pointer-events: none;
 }
 
-/* Indication sonore */
+/* indication sonore */
 .video-hint {
     position: absolute;
     top: 5px;
