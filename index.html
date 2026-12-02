@@ -218,13 +218,13 @@ The installation explored the human-machine link. with an electronic circuit tha
     	function toggleTopSection(button, content) {
         const isOpen = !content.hidden;
 
-        // Fermer les autres sections du menu du haut
+        // fermer autres sections du menu du haut
         topSections.forEach((section) => {
             section.content.hidden = true;
             section.button.classList.remove("active");
         });
 
-        // Si la section était fermée, l'ouvrir
+        // si section fermée, l'ouvrir
         if (!isOpen) {
             content.hidden = false;
             button.classList.add("active");
@@ -244,7 +244,7 @@ The installation explored the human-machine link. with an electronic circuit tha
     		});
 
 
-    		// MENU DE GAUCHE : LES 6 PROJETS
+    		// MENU DE GAUCHE PROJETS
 
     		const projectButtons = document.querySelectorAll(".projet-btn");
 
@@ -259,7 +259,7 @@ The installation explored the human-machine link. with an electronic circuit tha
 
             const isOpen = !project.hidden;
 
-            // Fermer tous les autres projets
+            // fermer tous les autres projets
             projectPanels.forEach((panel) => {
                 panel.hidden = true;
             });
@@ -268,7 +268,7 @@ The installation explored the human-machine link. with an electronic circuit tha
                 btn.classList.remove("active");
             });
 
-            // Ouvrir le projet cliqué s'il était fermé
+            // ouvrir le projet cliqué s'il était fermé
             if (!isOpen) {
                 project.hidden = false;
                 button.classList.add("active");
@@ -277,7 +277,7 @@ The installation explored the human-machine link. with an electronic circuit tha
     	});
 		</script>
 		<script>
-		// AGRANDISSEMENT DES PHOTOS
+		// AGRANDISSEMENT PHOTOS
 		document.querySelectorAll(".project-images img").forEach(img => {
 		    img.addEventListener("mouseenter", () => {
 		        const preview = document.createElement("img");
@@ -315,7 +315,7 @@ document.querySelectorAll(".video-thumb").forEach(thumb => {
 
         preview.play().catch(() => {});
 
-        // Synchronisation avec la vidéo originale
+        // synchronisation vidéo originale
         const sync = () => {
             if (preview && Math.abs(preview.currentTime - video.currentTime) > 0.15) {
                 preview.currentTime = video.currentTime;
@@ -338,7 +338,7 @@ document.querySelectorAll(".video-thumb").forEach(thumb => {
         }
     });
 
-    // Activer / désactiver le son
+    // activer / désactiver le son
     thumb.addEventListener("click", () => {
         video.muted = !video.muted;
         hint.textContent = video.muted ? "click for sound" : "click to mute";
